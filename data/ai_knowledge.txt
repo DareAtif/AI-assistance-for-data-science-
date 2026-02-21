@@ -1,0 +1,281 @@
+Artificial Intelligence is the simulation of human intelligence in machines.
+
+Machine Learning is a subset of Artificial Intelligence.
+
+Machine Learning allows systems to learn from data without explicit programming.
+
+Deep Learning is a subset of Machine Learning based on neural networks.
+
+Neural networks are inspired by the structure of the human brain.
+
+Supervised learning uses labeled data to train models.
+
+Unsupervised learning uses unlabeled data to find patterns.
+
+Reinforcement learning learns through rewards and penalties.
+
+Classification is a supervised learning task.
+
+Regression predicts continuous values.
+
+Clustering is an unsupervised learning technique.
+
+Overfitting occurs when a model learns noise instead of patterns.
+
+Underfitting occurs when a model cannot capture patterns.
+
+Bias is the error due to wrong assumptions in the model.
+
+Variance is the error due to sensitivity to small fluctuations.
+
+Accuracy measures overall correctness of a model.
+
+Precision measures correctness of positive predictions.
+
+Recall measures how many positive cases were found.
+
+F1 score is the harmonic mean of precision and recall.
+
+Confusion matrix evaluates classification performance.
+
+True positive means correctly predicted positive.
+
+True negative means correctly predicted negative.
+
+False positive means incorrectly predicted positive.
+
+False negative means incorrectly predicted negative.
+
+Feature is an input variable.
+
+Label is the output variable.
+
+Dataset is a collection of data.
+
+Training data is used to train the model.
+
+Test data is used to evaluate the model.
+
+Validation data is used to tune the model.
+
+Feature scaling improves model performance.
+
+Normalization scales values between 0 and 1.
+
+Standardization scales data with mean 0 and variance 1.
+
+Gradient descent is an optimization algorithm.
+
+Learning rate controls how fast the model learns.
+
+Loss function measures prediction error.
+
+Mean squared error is used in regression.
+
+Cross entropy loss is used in classification.
+
+Linear regression predicts continuous values.
+
+Logistic regression predicts probabilities.
+
+Decision tree splits data into branches.
+
+Random forest uses multiple decision trees.
+
+Random forest improves accuracy and reduces overfitting.
+
+Support vector machine finds optimal decision boundary.
+
+K nearest neighbors uses distance to classify.
+
+Naive Bayes uses probability theory.
+
+Neural network consists of layers.
+
+Input layer receives data.
+
+Hidden layer processes data.
+
+Output layer produces result.
+
+Activation function adds non-linearity.
+
+ReLU is a popular activation function.
+
+Sigmoid outputs values between 0 and 1.
+
+Softmax is used for multi-class classification.
+
+Epoch is one complete training cycle.
+
+Batch size is number of samples per training step.
+
+Iteration is one update step.
+
+Optimizer improves model performance.
+
+Adam optimizer is widely used.
+
+SGD is stochastic gradient descent.
+
+Dropout prevents overfitting.
+
+Regularization reduces model complexity.
+
+L1 regularization reduces feature importance.
+
+L2 regularization reduces weight magnitude.
+
+Hyperparameter tuning improves model performance.
+
+Grid search finds best parameters.
+
+Random search finds parameters randomly.
+
+Feature engineering improves model performance.
+
+Feature selection selects important features.
+
+Dimensionality reduction reduces features.
+
+PCA is principal component analysis.
+
+PCA reduces dimensionality.
+
+NLP stands for natural language processing.
+
+NLP helps machines understand human language.
+
+Tokenization splits text into words.
+
+Stopwords are common words removed.
+
+Stemming reduces words to root form.
+
+Lemmatization converts words to base form.
+
+Bag of words converts text to numbers.
+
+TF-IDF measures word importance.
+
+Word embeddings represent words as vectors.
+
+Sentence transformers create sentence embeddings.
+
+Cosine similarity measures similarity between vectors.
+
+Chatbot uses NLP to communicate.
+
+Computer vision processes images.
+
+CNN is convolutional neural network.
+
+CNN is used in image recognition.
+
+RNN processes sequential data.
+
+LSTM is long short-term memory network.
+
+Transformer is modern NLP architecture.
+
+BERT is transformer model.
+
+GPT is generative transformer model.
+
+OpenAI created GPT.
+
+Large language models are powerful AI models.
+
+LLM understands natural language.
+
+Vector database stores embeddings.
+
+FAISS is vector search library.
+
+Embedding converts text into vectors.
+
+Cosine similarity finds similar vectors.
+
+Streamlit builds web apps.
+
+Python is popular for AI.
+
+NumPy handles numerical operations.
+
+Pandas handles data analysis.
+
+Matplotlib creates plots.
+
+Scikit-learn provides ML algorithms.
+
+TensorFlow is deep learning library.
+
+PyTorch is deep learning library.
+
+Model training improves performance.
+
+Model evaluation measures performance.
+
+Model deployment makes model usable.
+
+API connects model to applications.
+
+REST API is common interface.
+
+JSON is data format.
+
+GitHub stores code.
+
+Version control tracks changes.
+
+Data preprocessing cleans data.
+
+Missing values should be handled.
+
+Outliers affect performance.
+
+Data cleaning improves accuracy.
+
+Data visualization helps understanding.
+
+Exploratory data analysis analyzes data.
+
+EDA finds patterns.
+
+Feature importance shows key features.
+
+Model pipeline organizes workflow.
+
+Production model serves users.
+
+Inference is prediction phase.
+
+Training phase builds model.
+
+Testing phase evaluates model.
+
+AI is used in healthcare.
+
+AI is used in finance.
+
+AI is used in chatbots.
+
+AI is used in recommendation systems.
+
+Recommendation system suggests products.
+
+Spam detection uses classification.
+
+Fraud detection uses machine learning.
+
+Face recognition uses computer vision.
+
+Speech recognition uses NLP.
+
+Self driving cars use AI.
+
+AI improves automation.
+
+AI improves efficiency.
+
+AI is future technology.
